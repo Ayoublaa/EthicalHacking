@@ -57,4 +57,4 @@ Les tests utilisent des données synthétiques dans un dossier temporaire.
 
 ## Usage de l'IA
 
-Claude a produit le code et cette documentation, à partir des choix et des demandes des auteurs. Les analyses et la synthèse affichées dans l'application viennent du modèle local, puis des décisions des auteurs.
+Un assistant d’IA générative a produit le code et cette documentation, à partir des choix et des demandes des auteurs. Les analyses et la synthèse affichées dans l'application viennent du modèle local, puis des décisions des auteurs.
