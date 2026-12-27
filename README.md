@@ -126,7 +126,7 @@ Le fichier `compose.yml` contient les mots de passe de démonstration publics de
 ## Contributions et usage de l'IA
 
 - **Ayoub et Kaoutar** ont choisi le projet et l'architecture, installé le laboratoire, signé les règles d'engagement, lancé les scans, analysé les services sans IA, puis pris les décisions de validation.
-- **Claude** (Anthropic) a produit le code de l'application, les documents fictifs, la règle de référence et cette documentation, à partir de leurs choix et de leurs demandes.
+- **Un assistant d’IA générative** a produit le code de l'application, les documents fictifs, la règle de référence et cette documentation, à partir de leurs choix et de leurs demandes.
 - **Qwen3.5 4B**, exécuté localement avec Ollama, a analysé les 33 services.
 
 ## Auteurs
