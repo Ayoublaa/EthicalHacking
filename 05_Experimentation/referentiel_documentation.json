@@ -1,6 +1,6 @@
 {
   "avertissement": "CORRIGE - a ne pas ouvrir avant la fin des deux analyses et de la validation.",
-  "auteur": "Claude, le 27/12/2026, avant reception du scan",
+  "auteur": "un assistant IA, le 27/12/2026, avant reception du scan",
   "regle": "conforme si un document decrit ce port sans incompatibilite ; contredit si un document affirme un etat ou un logiciel incompatible ; non_documente sinon. Une intention (devait, doit) n'est pas une contradiction.",
   "ports_annonces_fermes": {
     "10.77.0.20:23/tcp": ["D-010"],
