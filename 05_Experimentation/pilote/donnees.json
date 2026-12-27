@@ -1,5 +1,5 @@
 {
-  "avertissement": "LOT PILOTE - DONNEES ENTIEREMENT SYNTHETIQUES ecrites par Claude. Aucun scan n'a ete realise. Exclu des resultats finaux.",
+  "avertissement": "LOT PILOTE - DONNEES ENTIEREMENT SYNTHETIQUES ecrites par un assistant IA. Aucun scan n'a ete realise. Exclu des resultats finaux.",
   "observations": [
     {"id": "O-01", "texte": "10.99.0.10, port 22/tcp ouvert, service ssh, OpenSSH 9.6"},
     {"id": "O-02", "texte": "10.99.0.10, port 443/tcp ouvert, service https, nginx 1.26"},
