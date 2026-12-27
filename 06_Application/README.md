@@ -40,6 +40,8 @@ La base est créée dans `%LOCALAPPDATA%\ORBIS-AI\orbis.db`. Elle peut être dé
 
 ## Modifier et tester
 
+Depuis le dossier `06_Application` :
+
 ```powershell
 cd frontend; npm ci; npm run build
 cd ..\backend; python -m pip install -r requirements.txt pytest; python -m pytest
@@ -55,4 +57,4 @@ Les tests utilisent des données synthétiques dans un dossier temporaire.
 
 ## Usage de l'IA
 
-Le code et la documentation ont été écrits avec l'aide de Claude. Les auteurs les testent et les relisent. La synthèse dans l'application est produite par le modèle local.
+Claude a produit le code et cette documentation, à partir des choix et des demandes des auteurs. Les analyses et la synthèse affichées dans l'application viennent du modèle local, puis des décisions des auteurs.

@@ -79,6 +79,8 @@ L'application s'ouvre sur http://127.0.0.1:8000. L'interface est déjà compilé
 
 ### Vérifier nos chiffres
 
+Ouvrez un **nouveau terminal à la racine du projet** (`EthicalHacking`, et non `06_Application`), puis lancez :
+
 ```powershell
 python 05_Experimentation\resultats\verifier.py
 ```
@@ -121,9 +123,11 @@ Le fichier `compose.yml` contient les mots de passe de démonstration publics de
 - Les documents fictifs et la règle de référence ont été rédigés avec une IA.
 - Aucun port UDP n'a été scanné, et aucune vulnérabilité n'a été exploitée.
 
-## Usage de l'IA
+## Contributions et usage de l'IA
 
-Claude a aidé à écrire le code et les documents fictifs. Qwen3.5 4B, exécuté localement avec Ollama, a analysé les 33 services.
+- **Ayoub et Kaoutar** ont choisi le projet et l'architecture, installé le laboratoire, signé les règles d'engagement, lancé les scans, analysé les services sans IA, puis pris les décisions de validation.
+- **Claude** (Anthropic) a produit le code de l'application, les documents fictifs, la règle de référence et cette documentation, à partir de leurs choix et de leurs demandes.
+- **Qwen3.5 4B**, exécuté localement avec Ollama, a analysé les 33 services.
 
 ## Auteurs
 
