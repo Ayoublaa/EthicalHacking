@@ -1,0 +1,17 @@
+{
+  "auteur": "Claude, avant tout essai des modeles",
+  "unite": "un service = adresse IP + port tcp",
+  "faits_communs": ["D-01"],
+  "services": [
+    {"machine": "10.99.0.10", "port": 22,   "statut": "confirme",      "faits": ["O-01", "D-02"]},
+    {"machine": "10.99.0.10", "port": 443,  "statut": "contradiction", "faits": ["O-02", "D-03"]},
+    {"machine": "10.99.0.10", "port": 8080, "statut": "contradiction", "faits": ["O-03", "D-04"]},
+    {"machine": "10.99.0.20", "port": 21,   "statut": "non_declare",   "faits": ["O-04"]},
+    {"machine": "10.99.0.20", "port": 22,   "statut": "confirme",      "faits": ["O-05", "D-02"]},
+    {"machine": "10.99.0.20", "port": 5432, "statut": "confirme",      "faits": ["O-06", "D-05"]},
+    {"machine": "10.99.0.20", "port": 9100, "statut": "non_observe",   "faits": ["D-09"]},
+    {"machine": "10.99.0.30", "port": 445,  "statut": "confirme",      "faits": ["O-07", "D-06"]},
+    {"machine": "10.99.0.30", "port": 631,  "statut": "non_declare",   "faits": ["O-08"]},
+    {"machine": "10.99.0.30", "port": 873,  "statut": "non_observe",   "faits": ["D-07"]}
+  ]
+}

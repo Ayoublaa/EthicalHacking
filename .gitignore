@@ -1,0 +1,11 @@
+# Privé
+*_signe.pdf
+Fiche_Individuelle_*
+.env
+*.db
+# Technique
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+*.zip

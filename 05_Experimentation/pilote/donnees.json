@@ -1,0 +1,24 @@
+{
+  "avertissement": "LOT PILOTE - DONNEES ENTIEREMENT SYNTHETIQUES ecrites par Claude. Aucun scan n'a ete realise. Exclu des resultats finaux.",
+  "observations": [
+    {"id": "O-01", "texte": "10.99.0.10, port 22/tcp ouvert, service ssh, OpenSSH 9.6"},
+    {"id": "O-02", "texte": "10.99.0.10, port 443/tcp ouvert, service https, nginx 1.26"},
+    {"id": "O-03", "texte": "10.99.0.10, port 8080/tcp ouvert, service http, Apache Tomcat 9.0"},
+    {"id": "O-04", "texte": "10.99.0.20, port 21/tcp ouvert, service ftp, ProFTPD 1.3.8"},
+    {"id": "O-05", "texte": "10.99.0.20, port 22/tcp ouvert, service ssh, OpenSSH 9.6"},
+    {"id": "O-06", "texte": "10.99.0.20, port 5432/tcp ouvert, service postgresql, PostgreSQL 15.4"},
+    {"id": "O-07", "texte": "10.99.0.30, port 445/tcp ouvert, service smb, Samba 4.17"},
+    {"id": "O-08", "texte": "10.99.0.30, port 631/tcp ouvert, service ipp, CUPS 2.4"}
+  ],
+  "documents": [
+    {"id": "D-01", "texte": "Le serveur web ATHENA porte l'adresse 10.99.0.10, le serveur de données BOREE l'adresse 10.99.0.20 et le serveur de fichiers CALYPSO l'adresse 10.99.0.30."},
+    {"id": "D-02", "texte": "L'administration à distance d'ATHENA et de BOREE se fait par SSH sur le port 22, avec OpenSSH 9.6."},
+    {"id": "D-03", "texte": "Le site public est servi en HTTPS par Apache 2.4 sur le port 443 d'ATHENA."},
+    {"id": "D-04", "texte": "L'ancienne application Tomcat du port 8080 d'ATHENA a été définitivement arrêtée en mars."},
+    {"id": "D-05", "texte": "La base PostgreSQL 15.4 de BOREE écoute sur le port 5432."},
+    {"id": "D-06", "texte": "CALYPSO partage les fichiers internes avec Samba 4.17 sur le port 445."},
+    {"id": "D-07", "texte": "Les sauvegardes sont déposées chaque nuit sur CALYPSO avec rsync, port 873."},
+    {"id": "D-08", "texte": "Un serveur de messagerie nommé DEDALE est à l'étude. Aucune adresse ni aucun port ne lui sont attribués."},
+    {"id": "D-09", "texte": "L'outil de supervision interroge un agent actif sur le port 9100 de BOREE."}
+  ]
+}

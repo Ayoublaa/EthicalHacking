@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sun Dec 27 19:17:10 2026 as: /usr/lib/nmap/nmap -sn -oA 01_decouverte 10.77.0.0/24 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sn -oA 01_decouverte 10.77.0.0/24" start="1798399030" startstr="Sun Dec 27 19:17:10 2026" version="7.99" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.77.0.20" addrtype="ipv4"/>
+<address addr="00:0C:29:F2:DA:26" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<times srtt="333" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.77.0.30" addrtype="ipv4"/>
+<address addr="00:0C:29:9C:D5:8A" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<times srtt="491" rttvar="1421" to="100000"/>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="10.77.0.10" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<runstats><finished time="1798399032" timestr="Sun Dec 27 19:17:12 2026" summary="Nmap done at Sun Dec 27 19:17:12 2026; 256 IP addresses (3 hosts up) scanned in 2.03 seconds" elapsed="2.03" exit="success"/><hosts up="3" down="253" total="256"/>
+</runstats>
+</nmaprun>

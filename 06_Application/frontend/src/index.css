@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "@fontsource-variable/schibsted-grotesk";
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
+  --color-emsi: #0b7a43;
+  --color-foret: #07432a;
+  --color-encre: #14261d;
+  --color-pierre: #55675d;
+  --color-trait: #cfddd5;
+  --color-brume: #eff6f2;
+  --color-p1: #b42318;
+  --color-p2: #b54708;
+  --color-p3: #7a5d00;
+  --color-p4: #55675d;
+  --color-ecart: #b54708;
+  --color-fait: #3b6fd4;
+}
+@layer base {
+  body { @apply bg-white font-sans text-[15px] leading-normal text-encre antialiased; }
+  button, select, input, textarea { font: inherit; }
+  button:not(:disabled), select { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-emsi); outline-offset: 2px; }
+}
+/* Les services glissent d'une vue a l'autre : le meme service reste identifiable */
+.react-flow__node { transition: transform .55s cubic-bezier(.3, .7, .2, 1); }
+.react-flow__node.dragging { transition: none; }
+@media (prefers-reduced-motion: reduce) { .react-flow__node { transition: none; } }

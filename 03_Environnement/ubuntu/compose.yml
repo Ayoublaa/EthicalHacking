@@ -1,0 +1,45 @@
+# ORBIS AI - applications volontairement vulnerables de ORBIS-Ubuntu.
+# A demarrer UNIQUEMENT sur le reseau isole ORBIS-LAB, jamais en NAT ou en Bridged.
+# D'apres compose.yml de digininja/DVWA et le README de juice-shop/juice-shop.
+name: orbis
+
+services:
+  dvwa:
+    image: ghcr.io/digininja/dvwa:latest
+    pull_policy: missing        # le laboratoire n'a pas Internet
+    environment:
+      - DB_SERVER=db
+    depends_on:
+      - db
+    networks:
+      - dvwa
+    ports:
+      - "80:80"
+    restart: "no"
+
+  db:                           # non exposee hors de Docker
+    image: docker.io/library/mariadb:10
+    pull_policy: missing
+    environment:                # valeurs de demonstration publiques de DVWA
+      - MYSQL_ROOT_PASSWORD=dvwa
+      - MYSQL_DATABASE=dvwa
+      - MYSQL_USER=dvwa
+      - MYSQL_PASSWORD=p@ssw0rd
+    volumes:
+      - dvwa:/var/lib/mysql
+    networks:
+      - dvwa
+    restart: "no"
+
+  juice-shop:
+    image: docker.io/bkimminich/juice-shop:latest
+    pull_policy: missing
+    ports:
+      - "3000:3000"
+    restart: "no"
+
+networks:
+  dvwa:
+
+volumes:
+  dvwa:

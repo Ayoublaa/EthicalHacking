@@ -1,0 +1,19 @@
+Compare les OBSERVATIONS et les DOCUMENTS ci-dessous.
+
+Un service est défini par une adresse IP et un port. Pour chaque service cité dans les observations ou dans les documents, donne une seule entrée avec un statut :
+- "confirme" : le document et l'observation parlent du même service et sont d'accord.
+- "contradiction" : le document et l'observation parlent du même service mais se contredisent sur le logiciel, la version ou l'état.
+- "non_declare" : le service est observé, mais aucun document n'en parle.
+- "non_observe" : un document annonce le service actif, mais il est absent des observations.
+
+Règles :
+- "machine" contient l'adresse IP, jamais le nom du serveur.
+- "faits" contient les identifiants des faits qui justifient le statut, par exemple "O-01" ou "D-02".
+- "explication" est une phrase courte en français.
+- N'ajoute aucune entrée pour un élément sans adresse ou sans port.
+
+OBSERVATIONS
+{observations}
+
+DOCUMENTS
+{documents}

@@ -1,0 +1,53 @@
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 0.0.0.0:512             0.0.0.0:*               LISTEN      5060/xinetd     
+tcp        0      0 0.0.0.0:513             0.0.0.0:*               LISTEN      5060/xinetd     
+tcp        0      0 0.0.0.0:54881           0.0.0.0:*               LISTEN      4969/rpc.mountd 
+tcp        0      0 0.0.0.0:2049            0.0.0.0:*               LISTEN      -               
+tcp        0      0 0.0.0.0:514             0.0.0.0:*               LISTEN      5060/xinetd     
+tcp        0      0 0.0.0.0:8009            0.0.0.0:*               LISTEN      5155/jsvc       
+tcp        0      0 0.0.0.0:6697            0.0.0.0:*               LISTEN      5202/unrealircd 
+tcp        0      0 0.0.0.0:3306            0.0.0.0:*               LISTEN      4802/mysqld     
+tcp        0      0 0.0.0.0:1099            0.0.0.0:*               LISTEN      5193/rmiregistry
+tcp        0      0 0.0.0.0:6667            0.0.0.0:*               LISTEN      5202/unrealircd 
+tcp        0      0 0.0.0.0:139             0.0.0.0:*               LISTEN      5044/smbd       
+tcp        0      0 0.0.0.0:49387           0.0.0.0:*               LISTEN      -               
+tcp        0      0 0.0.0.0:5900            0.0.0.0:*               LISTEN      5214/Xtightvnc  
+tcp        0      0 0.0.0.0:111             0.0.0.0:*               LISTEN      4281/portmap    
+tcp        0      0 0.0.0.0:6000            0.0.0.0:*               LISTEN      5214/Xtightvnc  
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      5173/apache2    
+tcp        0      0 0.0.0.0:57808           0.0.0.0:*               LISTEN      4297/rpc.statd  
+tcp        0      0 0.0.0.0:50739           0.0.0.0:*               LISTEN      5193/rmiregistry
+tcp        0      0 0.0.0.0:8787            0.0.0.0:*               LISTEN      5197/ruby       
+tcp        0      0 0.0.0.0:8180            0.0.0.0:*               LISTEN      5155/jsvc       
+tcp        0      0 0.0.0.0:1524            0.0.0.0:*               LISTEN      5060/xinetd     
+tcp        0      0 0.0.0.0:21              0.0.0.0:*               LISTEN      5060/xinetd     
+tcp        0      0 10.77.0.20:53           0.0.0.0:*               LISTEN      4662/named      
+tcp        0      0 127.0.0.1:53            0.0.0.0:*               LISTEN      4662/named      
+tcp        0      0 0.0.0.0:23              0.0.0.0:*               LISTEN      5060/xinetd     
+tcp        0      0 0.0.0.0:5432            0.0.0.0:*               LISTEN      4881/postgres   
+tcp        0      0 0.0.0.0:25              0.0.0.0:*               LISTEN      5035/master     
+tcp        0      0 127.0.0.1:953           0.0.0.0:*               LISTEN      4662/named      
+tcp        0      0 0.0.0.0:445             0.0.0.0:*               LISTEN      5044/smbd       
+tcp6       0      0 :::2121                 :::*                    LISTEN      5099/proftpd: (acce
+tcp6       0      0 :::3632                 :::*                    LISTEN      4906/distccd    
+tcp6       0      0 :::53                   :::*                    LISTEN      4662/named      
+tcp6       0      0 :::22                   :::*                    LISTEN      4684/sshd       
+tcp6       0      0 :::5432                 :::*                    LISTEN      4881/postgres   
+tcp6       0      0 ::1:953                 :::*                    LISTEN      4662/named      
+udp        0      0 0.0.0.0:2049            0.0.0.0:*                           -               
+udp        0      0 10.77.0.20:137          0.0.0.0:*                           5042/nmbd       
+udp        0      0 0.0.0.0:137             0.0.0.0:*                           5042/nmbd       
+udp        0      0 10.77.0.20:138          0.0.0.0:*                           5042/nmbd       
+udp        0      0 0.0.0.0:138             0.0.0.0:*                           5042/nmbd       
+udp        0      0 0.0.0.0:43792           0.0.0.0:*                           4662/named      
+udp        0      0 0.0.0.0:657             0.0.0.0:*                           4297/rpc.statd  
+udp        0      0 0.0.0.0:52375           0.0.0.0:*                           -               
+udp        0      0 0.0.0.0:45108           0.0.0.0:*                           4297/rpc.statd  
+udp        0      0 10.77.0.20:53           0.0.0.0:*                           4662/named      
+udp        0      0 127.0.0.1:53            0.0.0.0:*                           4662/named      
+udp        0      0 0.0.0.0:69              0.0.0.0:*                           5060/xinetd     
+udp        0      0 0.0.0.0:111             0.0.0.0:*                           4281/portmap    
+udp        0      0 0.0.0.0:59007           0.0.0.0:*                           4969/rpc.mountd 
+udp6       0      0 :::48386                :::*                                4662/named      
+udp6       0      0 :::53                   :::*                                4662/named      

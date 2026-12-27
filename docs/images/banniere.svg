@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="ORBIS AI, cartographie vérifiable de la surface d'attaque">
+<rect width="1280" height="360" fill="#07442C"/>
+<g fill="none" stroke="#7DBE9A"><circle cx="1040" cy="180" r="130" stroke-width="2" opacity=".45"/><circle cx="1040" cy="180" r="88" stroke-width="30"/><circle cx="1040" cy="180" r="170" stroke-width="1.5" opacity=".25"/></g>
+<circle cx="1040" cy="180" r="32" fill="#7DBE9A"/>
+<g fill="#fff"><circle cx="1132" cy="88" r="7"/><circle cx="910" cy="180" r="7"/><circle cx="1105" cy="293" r="7"/><circle cx="950" cy="359" r="0"/></g><circle cx="960" cy="77" r="9" fill="#E8894A"/><circle cx="1170" cy="180" r="9" fill="#E8894A"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#fff"><text x="80" y="165" font-size="92" font-weight="700">ORBIS AI</text><text x="82" y="222" font-size="27">Cartographier une surface d'attaque avec une IA locale,</text><text x="82" y="260" font-size="27">et vérifier chaque conclusion par une preuve.</text></g>
+</svg>

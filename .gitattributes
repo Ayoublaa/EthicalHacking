@@ -1,0 +1,5 @@
+* text=auto
+04_Preuves/brutes/* -text
+05_Experimentation/resultats/* -text
+*.ps1 text eol=crlf
+06_Application/frontend/dist/** linguist-generated
